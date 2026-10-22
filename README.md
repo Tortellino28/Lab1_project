@@ -1,1 +1,1 @@
-# Lab1_project
+# Project for Laboratory of Bioinformatics 1 course
